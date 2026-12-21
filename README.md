@@ -4,7 +4,20 @@ AI code provenance on [WeilChain](https://console.weilliptic.ai/dashboard). Ever
 
 ## Install
 
-In PowerShell:
+**With Codex 0.177 or later (recommended):** from the Weilliptic Codex marketplace, which lists this plugin as `weilliptic-receipts-windows`:
+
+```powershell
+codex plugin marketplace add weilliptic-public/codex-plugins-marketplace
+```
+```powershell
+codex plugin add weilliptic-receipts-windows@weilliptic-codex
+```
+
+Start Codex and trust the hooks when it asks. Update with `codex plugin marketplace upgrade`; remove with `codex plugin remove weilliptic-receipts-windows@weilliptic-codex`. If `codex plugin add` waits without finishing, add `--disable remote_plugin`.
+
+**Use one way, not both.** If you installed earlier with `install.ps1`, run `uninstall.ps1` (below) before adding the plugin; otherwise every hook runs twice, recording and debiting twice.
+
+**With the install script** (older Codex, or Codex bundled in VS Code before plugin hooks): in PowerShell:
 
 ```powershell
 git clone https://github.com/weilliptic-public/codex-receipts-plugin-windows.git "$env:USERPROFILE\.weilliptic\codex-receipts-plugin-windows"

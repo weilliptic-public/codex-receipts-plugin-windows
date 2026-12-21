@@ -1,0 +1,17 @@
+{
+    "name": "weilliptic-receipts-windows",
+    "version": "0.1.1",
+    "description": "Audit AI code changes made with Codex on Weilchain (Windows). Records every file edit as a blockchain receipt",
+    "author": {
+        "name": "Weilliptic"
+    },
+    "homepage": "https://codensics.weilliptic.ai",
+    "repository": "https://github.com/weilliptic-public/codex-receipts-plugin-windows",
+    "keywords": [
+        "audit",
+        "weilchain",
+        "receipts",
+        "ai-provenance",
+        "codex"
+    ]
+}
